@@ -1,2 +1,2 @@
-[ ] Demo Video of Object Detection
-[ ] Demo Video of Hand Landmark Detection
+* [ ] Demo Video of Object Detection
+* [ ] Demo Video of Hand Landmark Detection
